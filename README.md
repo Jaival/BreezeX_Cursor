@@ -115,7 +115,7 @@ You can download latest `stable` & `development` releases from
 **Installation:**
 
 ```bash
-tar -xvf BreezeX-Dark.tar.gz                # extract `BreezeX-Dark.tar.gz`
+tar -xvf BreezeX-Dark.tar.xz                # extract `BreezeX-Dark.tar.xz`
 mv BreezeX-* ~/.icons/                      # Install to local users
 sudo mv BreezeX-* /usr/share/icons/         # Install to all users
 ```
