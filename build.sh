@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-version="v2.0.1"
+version="v2.1.0"
 
 error() (
   set -o pipefail
@@ -51,6 +51,12 @@ declare -A names
 names["BreezeX-Dark"]=$(with_version "Extended KDE Dark")
 names["BreezeX-Black"]=$(with_version "Extended KDE Black")
 names["BreezeX-Light"]=$(with_version "Extended KDE Light")
+names["BreezeX-ThaiTea"]=$(with_version "Extended KDE ThaiTea")
+names["BreezeX-Blueberry"]=$(with_version "Extended KDE Blueberry")
+names["BreezeX-Yogurt"]=$(with_version "Extended KDE Yogurt")
+names["BreezeX-Strawberry"]=$(with_version "Extended KDE Strawberry")
+names["BreezeX-Mint"]=$(with_version "Extended KDE Mint")
+names["BreezeX-Vanilla"]=$(with_version "Extended KDE Vanilla")
 
 # Cleanup old builds
 rm -rf themes bin

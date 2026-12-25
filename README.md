@@ -1,21 +1,20 @@
+### Open For Work On [Upwork](https://www.upwork.com/freelancers/~01560515c0c2cc3df1)
+
 # BreezeX Cursor
 
 Extended KDE cursor, Highly inspired on **KDE Breeze** for `Windows` and `Linux` with _HiDPi Support_ .
+
+> Fork of [ful1e5/BreezeX_Cursor](https://github.com/ful1e5/BreezeX_Cursor) (originally created by [Abdulkaiz Khatri](https://github.com/ful1e5)) with additional pastel color variants, Windows animation fixes, and automated releases.
 
 #### Extended!?
 
 BreezeX Cursor is an independent project that supports more XCursor sizes and also offers compatibility with Windows. BreezeX provides more cursor options than the standard Breeze Cursor and allows for customization of colors and cursor sizes using powerful open-source tools.
 
-[![build](https://github.com/ful1e5/BreezeX_Cursor/actions/workflows/build.yml/badge.svg)](https://github.com/ful1e5/BreezeX_Cursor/actions/workflows/build.yml)
+[![build](https://github.com/Jaival/BreezeX_Cursor/actions/workflows/build.yml/badge.svg)](https://github.com/Jaival/BreezeX_Cursor/actions/workflows/build.yml)
 
 ## Notes
 
 -   All cursor's SVG files are found in [svg](./svg) directory or you can also find them on [Figma](https://www.figma.com/design/Uo4LeHvFUPDgoqLjnFc1LB/BreezeX?node-id=2620-3&t=7QqTBQ4MOqXONrGI-1).
-
-<!-- If you're interested, you can learn more about "sponsor-spotlight" on
- https://dev.to/ful1e5/lets-give-recognition-to-those-supporting-our-work-on-github-sponsors-b00 -->
-
-![shoutout-sponsors](https://sponsor-spotlight.vercel.app/sponsor?login=ful1e5)
 
 -   **2024-07-01**: [b9d526d](https://github.com/ful1e5/BreezeX_Cursor/commit/b9d526df48ac582ea80b7b6329da903f2760e046) Partitioned cursor build configuration into multiple files according to platform:
     `build.toml` -> `configs/win_lg.build.toml`, `configs/win_rg.build.toml`, `configs/win_xl.build.toml`, `configs/x.build.toml`.
@@ -72,12 +71,42 @@ BreezeX Cursor is an independent project that supports more XCursor sizes and al
 -   Outline Color - `#FFFFFF` (White)
 -   Base Color - `#000000` (Black)
 
+### BreezeX ThaiTea
+
+-   Outline Color - `#240000` (Deep Espresso)
+-   Base Color - `#E4A0A1` (Warm Rose)
+
+### BreezeX Blueberry
+
+-   Outline Color - `#03003A` (Midnight Blue)
+-   Base Color - `#A6A5F9` (Periwinkle)
+
+### BreezeX Yogurt
+
+-   Outline Color - `#061320` (Deep Navy)
+-   Base Color - `#CAE4FA` (Sky Blue)
+
+### BreezeX Strawberry
+
+-   Outline Color - `#43294A` (Deep Plum)
+-   Base Color - `#F3DBFA` (Lilac Pink)
+
+### BreezeX Mint
+
+-   Outline Color - `#232E12` (Dark Olive)
+-   Base Color - `#D8F182` (Mint Green)
+
+### BreezeX Vanilla
+
+-   Outline Color - `#101101` (Deep Olive Black)
+-   Base Color - `#E3DE84` (Pastel Yellow)
+
 ## How to get it
 
 ### Easiest Way
 
 You can download latest `stable` & `development` releases from
-[Release Page](https://github.com/ful1e5/BreezeX_Cursor/releases).
+[Release Page](https://github.com/Jaival/BreezeX_Cursor/releases).
 
 ## Installing BreezeX Cursor
 
@@ -86,7 +115,7 @@ You can download latest `stable` & `development` releases from
 **Installation:**
 
 ```bash
-tar -xvf BreezeX-Dark.tar.gz                # extract `BreezeX-Dark.tar.gz`
+tar -xvf BreezeX-Dark.tar.xz                # extract `BreezeX-Dark.tar.xz`
 mv BreezeX-* ~/.icons/                      # Install to local users
 sudo mv BreezeX-* /usr/share/icons/         # Install to all users
 ```
@@ -134,7 +163,7 @@ Run the `uninstall.bat` script packed with the `.zip` archive
 ### Quick start
 
 1. Install [build prerequisites](#prerequisites) on your system
-2. `git clone https://github.com/ful1e5/BreezeX_Cursor`
+2. `git clone https://github.com/Jaival/BreezeX_Cursor`
 3. `cd BreezeX_Cursor`
 4. `bun install`
 5. `bun run generate`
@@ -286,7 +315,7 @@ For a blueprint for creating XCursors, you may also want to refer to [Cursor-dem
 
 ## Bugs
 
-Bugs should be reported [here](https://github.com/ful1e5/BreezeX_Cursor/issues) on the Github issues page.
+Bugs should be reported [here](https://github.com/Jaival/BreezeX_Cursor/issues) on the Github issues page.
 
 ## Getting Help
 
