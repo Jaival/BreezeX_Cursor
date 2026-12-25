@@ -22,5 +22,53 @@
       { "match": "#00FF00", "replace": "#FFFFFF" },
       { "match": "#0000FF", "replace": "#4D4D4D" }
     ]
+  },
+  "BreezeX-ThaiTea": {
+    "dir": "svg",
+    "out": "bitmaps/BreezeX-ThaiTea",
+    "colors": [
+      { "match": "#00FF00", "replace": "#E4A0A1" },
+      { "match": "#0000FF", "replace": "#240000" }
+    ]
+  },
+  "BreezeX-Blueberry": {
+    "dir": "svg",
+    "out": "bitmaps/BreezeX-Blueberry",
+    "colors": [
+      { "match": "#00FF00", "replace": "#A6A5F9" },
+      { "match": "#0000FF", "replace": "#03003A" }
+    ]
+  },
+  "BreezeX-Yogurt": {
+    "dir": "svg",
+    "out": "bitmaps/BreezeX-Yogurt",
+    "colors": [
+      { "match": "#00FF00", "replace": "#CAE4FA" },
+      { "match": "#0000FF", "replace": "#061320" }
+    ]
+  },
+  "BreezeX-Strawberry": {
+    "dir": "svg",
+    "out": "bitmaps/BreezeX-Strawberry",
+    "colors": [
+      { "match": "#00FF00", "replace": "#F3DBFA" },
+      { "match": "#0000FF", "replace": "#43294A" }
+    ]
+  },
+  "BreezeX-Mint": {
+    "dir": "svg",
+    "out": "bitmaps/BreezeX-Mint",
+    "colors": [
+      { "match": "#00FF00", "replace": "#D8F182" },
+      { "match": "#0000FF", "replace": "#232E12" }
+    ]
+  },
+  "BreezeX-Vanilla": {
+    "dir": "svg",
+    "out": "bitmaps/BreezeX-Vanilla",
+    "colors": [
+      { "match": "#00FF00", "replace": "#E3DE84" },
+      { "match": "#0000FF", "replace": "#101101" }
+    ]
   }
 }

@@ -72,6 +72,36 @@ BreezeX Cursor is an independent project that supports more XCursor sizes and al
 -   Outline Color - `#FFFFFF` (White)
 -   Base Color - `#000000` (Black)
 
+### BreezeX ThaiTea
+
+-   Outline Color - `#240000` (Deep Espresso)
+-   Base Color - `#E4A0A1` (Warm Rose)
+
+### BreezeX Blueberry
+
+-   Outline Color - `#03003A` (Midnight Blue)
+-   Base Color - `#A6A5F9` (Periwinkle)
+
+### BreezeX Yogurt
+
+-   Outline Color - `#061320` (Deep Navy)
+-   Base Color - `#CAE4FA` (Sky Blue)
+
+### BreezeX Strawberry
+
+-   Outline Color - `#43294A` (Deep Plum)
+-   Base Color - `#F3DBFA` (Lilac Pink)
+
+### BreezeX Mint
+
+-   Outline Color - `#232E12` (Dark Olive)
+-   Base Color - `#D8F182` (Mint Green)
+
+### BreezeX Vanilla
+
+-   Outline Color - `#101101` (Deep Olive Black)
+-   Base Color - `#E3DE84` (Pastel Yellow)
+
 ## How to get it
 
 ### Easiest Way
