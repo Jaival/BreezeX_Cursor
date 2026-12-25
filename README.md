@@ -129,15 +129,15 @@ Run the `uninstall.bat` script packed with the `.zip` archive
 
 -   Python version 3.7 or higher
 -   [clickgen](https://github.com/ful1e5/clickgen)>=2.2.5 (`pip install clickgen`)
--   [yarn](https://github.com/yarnpkg/yarn)
+-   [bun](https://bun.sh)
 
 ### Quick start
 
 1. Install [build prerequisites](#prerequisites) on your system
 2. `git clone https://github.com/ful1e5/BreezeX_Cursor`
 3. `cd BreezeX_Cursor`
-4. `yarn install`
-5. `yarn generate`
+4. `bun install`
+5. `bun run generate`
 6. See [Installing BreezeX Cursor](#installing-breezex-cursor).
 
 ### Getting Started
@@ -167,13 +167,13 @@ The process of creating custom cursor themes involves two main steps:
 3. `-wc` (optional): Watch Background color, which replaces the `#FF0000` color in the SVG.
 
 ```bash
-npx cbmp [...] -bc "<hex>" -oc "<hex>" -wc "<hex>"
+bunx cbmp [...] -bc "<hex>" -oc "<hex>" -wc "<hex>"
 ```
 
 Alternatively, you can provide a JSON configuration file to render SVG files, which contains a sequence of `cbmp` commands:
 
 ```bash
-npx cbmp render.json
+bunx cbmp render.json
 ```
 
 #### Customize Sizes
@@ -211,7 +211,7 @@ ctgen configs/x.build.toml -s 16 18 24 32 -p x11 -d "bitmaps/BreezeX-Dark" -n "B
 Lets generate BreezeX Cursor with green and black colors:
 
 ```bash
-npx cbmp -d "svg" -o "bitmaps/BreezeX-Hacker" -bc "#00FE00" -oc "#000000"
+bunx cbmp -d "svg" -o "bitmaps/BreezeX-Hacker" -bc "#00FE00" -oc "#000000"
 ```
 
 After rendering custom color you have to build cursor through `ctgen`:
@@ -229,7 +229,7 @@ Afterwards, Generated theme can be found in the `themes` directory.
 ###### BreezeX Gruvbox
 
 ```bash
-npx cbmp -d "svg/original" -o "bitmaps/BreezeX-Gruvbox" -bc "#282828" -oc "#EBDBB2"
+bunx cbmp -d "svg/original" -o "bitmaps/BreezeX-Gruvbox" -bc "#282828" -oc "#EBDBB2"
 
 ctgen configs/x.build.toml -d "bitmaps/BreezeX-Gruvbox" -n "BreezeX-Gruvbox" -c "Groovy BreezeX cursors."
 
@@ -241,7 +241,7 @@ ctgen configs/win_xl.build.toml -d "bitmaps/BreezeX-Gruvbox" -n "BreezeX-Gruvbox
 ###### BreezeX Solarized Dark
 
 ```bash
-npx cbmp -d "svg/original" -o "bitmaps/BreezeX-Solarized-Dark" -bc "#002b36" -oc "#839496"
+bunx cbmp -d "svg/original" -o "bitmaps/BreezeX-Solarized-Dark" -bc "#002b36" -oc "#839496"
 
 ctgen configs/x.build.toml -d "bitmaps/BreezeX-Solarized-Dark" -n "BreezeX-Solarized-Dark" -c "Solarized Dark BreezeX cursors."
 
@@ -253,7 +253,7 @@ ctgen configs/win_xl.build.toml -d "bitmaps/BreezeX-Solarized-Dark" -n "BreezeX-
 ###### BreezeX Solarized Light
 
 ```bash
-npx cbmp -d "svg/original" -o "bitmaps/BreezeX-Solarized-Light" -bc "#839496" -oc "#002b36"
+bunx cbmp -d "svg/original" -o "bitmaps/BreezeX-Solarized-Light" -bc "#839496" -oc "#002b36"
 
 ctgen configs/x.build.toml -d "bitmaps/BreezeX-Solarized-Light" -n "BreezeX-Solarized-Light" -c "Solarized Light BreezeX cursors."
 
@@ -266,7 +266,7 @@ ctgen configs/win_xl.build.toml -d "bitmaps/BreezeX-Solarized-Light" -n "BreezeX
 ###### BreezeX Dracula
 
 ```bash
-npx cbmp -d "svg/original" -o "bitmaas/BreezeX-Dracula" -bc "#282a36" -oc "#f8f8f2"
+bunx cbmp -d "svg/original" -o "bitmaas/BreezeX-Dracula" -bc "#282a36" -oc "#f8f8f2"
 
 ctgen configs/x.build.toml -d "bitmaps/BreezeX-Dracula" -n "BreezeX-Dracula" -c "Dracula BreezeX cursors."
 
